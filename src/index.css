@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  /* Define your gold color palette */
+  --color-gold-300: #EDBA02;
+  --color-gold-400: #D4AF37;
+  --color-gold-500: #C5A028;
+  --color-gold-600: #B8860B;
+  --color-gold-700: #AA7705;
+  --color-gold-800: #8B6508;
+  --color-gold-900: #6E4B0A;
+  --color-gold-950: #4B2E0A;
+  
+  /* You can also define other theme values here */
+  --font-family-sans: ui-sans-serif, system-ui, sans-serif;
+  --font-family-serif: ui-serif, Georgia, serif;
+  --font-family-mono: ui-monospace, SFMono-Regular, monospace;
+}
